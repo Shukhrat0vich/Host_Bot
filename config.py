@@ -23,7 +23,7 @@ BOT_TOKEN = os.getenv('BOT_TOKEN')  # <-- BU YERDA TO'G'RI!
 
 if not BOT_TOKEN:
     # Fallback: VAQTINCHALIK, xavfsiz emas!
-    BOT_TOKEN = '8289638350:AAGVpe5vccxvnXePo3okyVF5DwnGvsa0wXw'
+    BOT_TOKEN = '7238889898:AAFf7JNP3Zlsy82sKxMqFiSjIchovIhSSP0'
     print("OGOHLANTIRISH: .env dan BOT_TOKEN topilmadi! Hardcoded ishlatildi (xavfsiz emas).")
 else:
     print(f"DEBUG: BOT_TOKEN yuklandi (qisman): {BOT_TOKEN[:20]}...")
