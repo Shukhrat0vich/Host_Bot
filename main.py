@@ -1210,7 +1210,7 @@ async def admin_reports_list(callback: CallbackQuery):
         )])
 
     kb.append([InlineKeyboardButton(text="🔄 Yangilash", callback_data=f"admin_{action}")])
-    kb.append([InlineKeyboardButton(text="◶ Admin Panel", callback_data="admin_panel")])
+    kb.append([InlineKeyboardButton(text="◀️ Admin Panel", callback_data="admin_panel")])
 
     await callback.message.edit_text(
         text,
@@ -1235,7 +1235,7 @@ async def show_admin_stats(callback: CallbackQuery):
     )
 
     kb = InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="◶ Admin Panel", callback_data="admin_panel")]
+        [InlineKeyboardButton(text="◀️ Admin Panel", callback_data="admin_panel")]
     ])
 
     await callback.message.edit_text(stats_text, parse_mode='HTML', reply_markup=kb)
@@ -1416,7 +1416,7 @@ async def delete_report_handler(callback: CallbackQuery):
             await callback.message.edit_text(
                 f"✅ Murojaat #{report_id} o'chirildi!",
                 reply_markup=InlineKeyboardMarkup(inline_keyboard=[
-                    [InlineKeyboardButton(text="◶ Admin Panel", callback_data="admin_panel")]
+                    [InlineKeyboardButton(text="◀️ Admin Panel", callback_data="admin_panel")]
                 ])
             )
         else:
